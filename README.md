@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing data analytics and data engineering work.
 
-Live site: https://niteshkumar2004.github.io/NITESH_PORTFOLIO/
+Live site: https://niteshkumar2004.github.io/Nitesh-s_Protfolio/
 
 ## What is inside
 
